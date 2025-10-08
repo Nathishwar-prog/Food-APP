@@ -1,0 +1,5 @@
+{
+  "name": "Food-Fusion",
+  "description": "A modern, responsive e-commerce food website built with React, Redux, and Tailwind CSS. Users can browse food categories, view item details, and manage a shopping cart.",
+  "requestFramePermissions": []
+}
